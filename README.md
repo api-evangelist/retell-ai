@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Retell AI provides voice AI infrastructure for building conversational agents with low-latency turn detection, interruption handling, tool calling, knowledge bases, and conversation flows. The Retell SDK exposes a published OpenAPI spec covering agents, calls, voices, knowledge bases, conversation flows, batches, and chat agents.
+Retell AI delivers a comprehensive voice AI platform that enables developers to build, test, and deploy conversational agents with real‑time, low‑latency turn detection and interruption handling. The service supports tool calling, knowledge‑base integration, and customizable conversation flows, all powered by large language models such as OpenAI GPT, Anthropic Claude, and Retell’s own Tell‑1. Through a robust SDK and fully documented OpenAPI specifications, users can manage agents, voice profiles, phone numbers, batch calls, and analytics, making it suitable for contact‑center automation, customer support, and enterprise voice applications.
 
 **Areas:** Artificial Intelligence · Voice · Agents · Real-Time · Conversational AI · Voice AI · Voice Agents
 
@@ -72,7 +72,7 @@ Retell AI provides voice AI infrastructure for building conversational agents wi
 
 Everything profiled for Retell AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/retell-ai/](https://apis.io/providers/retell-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (78)
+### APIs (134)
 
 - [Retell AI Add Community Voice API](https://apis.io/apis/retell-ai/retell-ai-add-community-voice-api/) — The Add Community Voice API from Retell AI — 1 operation(s) for add community voice.
 - [Retell AI Add Knowledge Base Sources API](https://apis.io/apis/retell-ai/retell-ai-add-knowledge-base-sources-api/) — The Add Knowledge Base Sources API from Retell AI — 1 operation(s) for add knowledge base sources.
@@ -152,16 +152,73 @@ Everything profiled for Retell AI is published on APIs.io rather than in this re
 - [Retell AI Update Phone Number API](https://apis.io/apis/retell-ai/retell-ai-update-phone-number-api/) — The Update Phone Number API from Retell AI — 1 operation(s) for update phone number.
 - [Retell AI Update Retell Llm API](https://apis.io/apis/retell-ai/retell-ai-update-retell-llm-api/) — The Update Retell Llm API from Retell AI — 1 operation(s) for update retell llm.
 - [Retell AI Update Test Case Definition API](https://apis.io/apis/retell-ai/retell-ai-update-test-case-definition-api/) — The Update Test Case Definition API from Retell AI — 1 operation(s) for update test case definition.
+- [Retell AI Backfill Contact Analysis Data API](https://apis.io/apis/retell-ai/retell-ai-backfill-contact-analysis-data-api/) — The Backfill Contact Analysis Data API from Retell AI, for backfill contact analysis data.
+- [Retell AI Create App API](https://apis.io/apis/retell-ai/retell-ai-create-app-api/) — The Create App API from Retell AI, for create app.
+- [Retell AI Create Asset API](https://apis.io/apis/retell-ai/retell-ai-create-asset-api/) — The Create Asset API from Retell AI, for create asset.
+- [Retell AI Create Campaign API](https://apis.io/apis/retell-ai/retell-ai-create-campaign-api/) — The Create Campaign API from Retell AI, for create campaign.
+- [Retell AI Create Contact API](https://apis.io/apis/retell-ai/retell-ai-create-contact-api/) — The Create Contact API from Retell AI, for create contact.
+- [Retell AI Create Contact Import API](https://apis.io/apis/retell-ai/retell-ai-create-contact-import-api/) — The Create Contact Import API from Retell AI, for create contact import.
+- [Retell AI Delete App API](https://apis.io/apis/retell-ai/retell-ai-delete-app-api/) — The Delete App API from Retell AI, for delete app.
+- [Retell AI Delete Campaign API](https://apis.io/apis/retell-ai/retell-ai-delete-campaign-api/) — The Delete Campaign API from Retell AI, for delete campaign.
+- [Retell AI Delete Chat API](https://apis.io/apis/retell-ai/retell-ai-delete-chat-api/) — The Delete Chat API from Retell AI, for delete chat.
+- [Retell AI Delete Contact API](https://apis.io/apis/retell-ai/retell-ai-delete-contact-api/) — The Delete Contact API from Retell AI, for delete contact.
+- [Retell AI Duplicate Campaign API](https://apis.io/apis/retell-ai/retell-ai-duplicate-campaign-api/) — The Duplicate Campaign API from Retell AI, for duplicate campaign.
+- [Retell AI Get Agent Root API](https://apis.io/apis/retell-ai/retell-ai-get-agent-root-api/) — The Get Agent Root API from Retell AI, for get agent root.
+- [Retell AI Get Api Key Info API](https://apis.io/apis/retell-ai/retell-ai-get-api-key-info-api/) — The Get Api Key Info API from Retell AI, for get api key info.
+- [Retell AI Get App API](https://apis.io/apis/retell-ai/retell-ai-get-app-api/) — The Get App API from Retell AI, for get app.
+- [Retell AI Get App Tool Schema API](https://apis.io/apis/retell-ai/retell-ai-get-app-tool-schema-api/) — The Get App Tool Schema API from Retell AI, for get app tool schema.
+- [Retell AI Get Backfill Contact Job Status API](https://apis.io/apis/retell-ai/retell-ai-get-backfill-contact-job-status-api/) — The Get Backfill Contact Job Status API from Retell AI, for get backfill contact job status.
+- [Retell AI Get Campaign API](https://apis.io/apis/retell-ai/retell-ai-get-campaign-api/) — The Get Campaign API from Retell AI, for get campaign.
+- [Retell AI Get Campaign Contact API](https://apis.io/apis/retell-ai/retell-ai-get-campaign-contact-api/) — The Get Campaign Contact API from Retell AI, for get campaign contact.
+- [Retell AI Get Contact API](https://apis.io/apis/retell-ai/retell-ai-get-contact-api/) — The Get Contact API from Retell AI, for get contact.
+- [Retell AI Get Contact By Phone API](https://apis.io/apis/retell-ai/retell-ai-get-contact-by-phone-api/) — The Get Contact By Phone API from Retell AI, for get contact by phone.
+- [Retell AI Get Crm Config API](https://apis.io/apis/retell-ai/retell-ai-get-crm-config-api/) — The Get Crm Config API from Retell AI, for get crm config.
+- [Retell AI Get Crm Schema API](https://apis.io/apis/retell-ai/retell-ai-get-crm-schema-api/) — The Get Crm Schema API from Retell AI, for get crm schema.
+- [Retell AI Get Handbook Presets API](https://apis.io/apis/retell-ai/retell-ai-get-handbook-presets-api/) — The Get Handbook Presets API from Retell AI, for get handbook presets.
+- [Retell AI Get Sync Job Status API](https://apis.io/apis/retell-ai/retell-ai-get-sync-job-status-api/) — The Get Sync Job Status API from Retell AI, for get sync job status.
+- [Retell AI Launch Campaign API](https://apis.io/apis/retell-ai/retell-ai-launch-campaign-api/) — The Launch Campaign API from Retell AI, for launch campaign.
+- [Retell AI List Agent Versions API](https://apis.io/apis/retell-ai/retell-ai-list-agent-versions-api/) — The List Agent Versions API from Retell AI, for list agent versions.
+- [Retell AI List App Templates API](https://apis.io/apis/retell-ai/retell-ai-list-app-templates-api/) — The List App Templates API from Retell AI, for list app templates.
+- [Retell AI List App Usages API](https://apis.io/apis/retell-ai/retell-ai-list-app-usages-api/) — The List App Usages API from Retell AI, for list app usages.
+- [Retell AI List Apps API](https://apis.io/apis/retell-ai/retell-ai-list-apps-api/) — The List Apps API from Retell AI, for list apps.
+- [Retell AI List Campaign API](https://apis.io/apis/retell-ai/retell-ai-list-campaign-api/) — The List Campaign API from Retell AI, for list campaign.
+- [Retell AI List Campaign Contacts API](https://apis.io/apis/retell-ai/retell-ai-list-campaign-contacts-api/) — The List Campaign Contacts API from Retell AI, for list campaign contacts.
+- [Retell AI List Contact Conversations API](https://apis.io/apis/retell-ai/retell-ai-list-contact-conversations-api/) — The List Contact Conversations API from Retell AI, for list contact conversations.
+- [Retell AI List Contacts API](https://apis.io/apis/retell-ai/retell-ai-list-contacts-api/) — The List Contacts API from Retell AI, for list contacts.
+- [Retell AI Listen Live Call API](https://apis.io/apis/retell-ai/retell-ai-listen-live-call-api/) — The Listen Live Call API from Retell AI, for listen live call.
+- [Retell AI Pause Campaign API](https://apis.io/apis/retell-ai/retell-ai-pause-campaign-api/) — The Pause Campaign API from Retell AI, for pause campaign.
+- [Retell AI Purchase Campaign Numbers API](https://apis.io/apis/retell-ai/retell-ai-purchase-campaign-numbers-api/) — The Purchase Campaign Numbers API from Retell AI, for purchase campaign numbers.
+- [Retell AI Record Chat Message API](https://apis.io/apis/retell-ai/retell-ai-record-chat-message-api/) — The Record Chat Message API from Retell AI, for record chat message.
+- [Retell AI Refresh Knowledge Base API](https://apis.io/apis/retell-ai/retell-ai-refresh-knowledge-base-api/) — The Refresh Knowledge Base API from Retell AI, for refresh knowledge base.
+- [Retell AI Repair Agent API](https://apis.io/apis/retell-ai/retell-ai-repair-agent-api/) — The Repair Agent API from Retell AI, for repair agent.
+- [Retell AI Rerun Call Analysis API](https://apis.io/apis/retell-ai/retell-ai-rerun-call-analysis-api/) — The Rerun Call Analysis API from Retell AI, for rerun call analysis.
+- [Retell AI Rerun Chat Analysis API](https://apis.io/apis/retell-ai/retell-ai-rerun-chat-analysis-api/) — The Rerun Chat Analysis API from Retell AI, for rerun chat analysis.
+- [Retell AI Resume Campaign API](https://apis.io/apis/retell-ai/retell-ai-resume-campaign-api/) — The Resume Campaign API from Retell AI, for resume campaign.
+- [Retell AI Run Sync Job API](https://apis.io/apis/retell-ai/retell-ai-run-sync-job-api/) — The Run Sync Job API from Retell AI, for run sync job.
+- [Retell AI Stop Campaign API](https://apis.io/apis/retell-ai/retell-ai-stop-campaign-api/) — The Stop Campaign API from Retell AI, for stop campaign.
+- [Retell AI Stop Campaign Contact API](https://apis.io/apis/retell-ai/retell-ai-stop-campaign-contact-api/) — The Stop Campaign Contact API from Retell AI, for stop campaign contact.
+- [Retell AI Take Over Live Call API](https://apis.io/apis/retell-ai/retell-ai-take-over-live-call-api/) — The Take Over Live Call API from Retell AI, for take over live call.
+- [Retell AI Test App Auth API](https://apis.io/apis/retell-ai/retell-ai-test-app-auth-api/) — The Test App Auth API from Retell AI, for test app auth.
+- [Retell AI Update Agent Root API](https://apis.io/apis/retell-ai/retell-ai-update-agent-root-api/) — The Update Agent Root API from Retell AI, for update agent root.
+- [Retell AI Update App API](https://apis.io/apis/retell-ai/retell-ai-update-app-api/) — The Update App API from Retell AI, for update app.
+- [Retell AI Update Campaign API](https://apis.io/apis/retell-ai/retell-ai-update-campaign-api/) — The Update Campaign API from Retell AI, for update campaign.
+- [Retell AI Update Contact API](https://apis.io/apis/retell-ai/retell-ai-update-contact-api/) — The Update Contact API from Retell AI, for update contact.
+- [Retell AI Update Crm Config API](https://apis.io/apis/retell-ai/retell-ai-update-crm-config-api/) — The Update Crm Config API from Retell AI, for update crm config.
+- [Retell AI Update Live Call API](https://apis.io/apis/retell-ai/retell-ai-update-live-call-api/) — The Update Live Call API from Retell AI, for update live call.
+- [Retell AI Upload And Launch Campaign API](https://apis.io/apis/retell-ai/retell-ai-upload-and-launch-campaign-api/) — The Upload And Launch Campaign API from Retell AI, for upload and launch campaign.
+- [Retell AI Upload Contact Import File API](https://apis.io/apis/retell-ai/retell-ai-upload-contact-import-file-api/) — The Upload Contact Import File API from Retell AI, for upload contact import file.
+- [Retell AI Validate Campaign API](https://apis.io/apis/retell-ai/retell-ai-validate-campaign-api/) — The Validate Campaign API from Retell AI, for validate campaign.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Retell AI WebSocket APIs](https://apis.io/asyncapis/retell-ai/retell-ai-asyncapi/)
+- [Retell Ai Webhooks](https://apis.io/asyncapis/retell-ai/retell-ai-webhooks/)
 
 #### Event channels (2)
 
@@ -180,7 +237,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Retell Ai Agentic Access](https://apis.io/agentic-access/retell-ai/retell-ai-agentic-access/)
+- [Retell AI Agentic Access](https://apis.io/agentic-access/retell-ai/retell-ai-agentic-access/)
+
+#### JSON Schema (43)
+
+The data models the API reads and writes.
+
+- [AgentOverrideRequest](https://apis.io/schemas/retell-ai/retell-ai-agent-override-request/)
+- [AgentRequest](https://apis.io/schemas/retell-ai/retell-ai-agent-request/)
+- [AgentResponse](https://apis.io/schemas/retell-ai/retell-ai-agent-response/)
+- [AgentVersionReference](https://apis.io/schemas/retell-ai/retell-ai-agent-version-reference/)
+- [AgentWeight](https://apis.io/schemas/retell-ai/retell-ai-agent-weight/)
+- [BatchCallResponse](https://apis.io/schemas/retell-ai/retell-ai-batch-call-response/)
+- [BatchCallTask](https://apis.io/schemas/retell-ai/retell-ai-batch-call-task/)
+- [CallFilter](https://apis.io/schemas/retell-ai/retell-ai-call-filter/)
+- [CallTimeWindow](https://apis.io/schemas/retell-ai/retell-ai-call-time-window/)
+- [ChatAgentRequest](https://apis.io/schemas/retell-ai/retell-ai-chat-agent-request/)
+- [ChatAgentResponse](https://apis.io/schemas/retell-ai/retell-ai-chat-agent-response/)
+- [ChatMessageInput](https://apis.io/schemas/retell-ai/retell-ai-chat-message-input/)
+- [ChatResponse](https://apis.io/schemas/retell-ai/retell-ai-chat-response/)
+- [ConversationFlow](https://apis.io/schemas/retell-ai/retell-ai-conversation-flow/)
+- [ConversationFlowComponent](https://apis.io/schemas/retell-ai/retell-ai-conversation-flow-component/)
+- [ConversationFlowComponentResponse](https://apis.io/schemas/retell-ai/retell-ai-conversation-flow-component-response/)
+- [ConversationFlowResponse](https://apis.io/schemas/retell-ai/retell-ai-conversation-flow-response/)
+- [CreateAgentVersionRequest](https://apis.io/schemas/retell-ai/retell-ai-create-agent-version-request/)
+- [CreateConversationFlowComponentRequest](https://apis.io/schemas/retell-ai/retell-ai-create-conversation-flow-component-request/)
+- [CreateConversationFlowRequest](https://apis.io/schemas/retell-ai/retell-ai-create-conversation-flow-request/)
+- [DisconnectionReason](https://apis.io/schemas/retell-ai/retell-ai-disconnection-reason/)
+- [KnowledgeBaseAddSourcesRequest](https://apis.io/schemas/retell-ai/retell-ai-knowledge-base-add-sources-request/)
+- [KnowledgeBaseRequest](https://apis.io/schemas/retell-ai/retell-ai-knowledge-base-request/)
+- [KnowledgeBaseResponse](https://apis.io/schemas/retell-ai/retell-ai-knowledge-base-response/)
+- [MCPToolDefinition](https://apis.io/schemas/retell-ai/retell-ai-mcptool-definition/)
+- …and 18 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Retell Ai Context](https://apis.io/jsonld/retell-ai/retell-ai-context/)
 
 #### Collections (79)
 
@@ -213,37 +307,69 @@ Postman and Open Collection request collections.
 - [Retell SDK Add Community Voice Delete Chat Agent API](https://apis.io/collections/retell-ai/open-retell-ai-delete-chat-agent-api/)
 - …and 54 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (78)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Retell AI Add Community Voice Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-add-community-voice-api-phrasing-overlay/)
+- [Retell AI Add Knowledge Base Sources Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-add-knowledge-base-sources-api-phrasing-overlay/)
+- [Retell AI Agent Playground Completion Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-agent-playground-completion-api-phrasing-overlay/)
+- [Retell AI Clone Voice Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-clone-voice-api-phrasing-overlay/)
+- [Retell AI Create Agent Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-agent-api-phrasing-overlay/)
+- [Retell AI Create Agent Version Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-agent-version-api-phrasing-overlay/)
+- [Retell AI Create Batch Call Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-batch-call-api-phrasing-overlay/)
+- [Retell AI Create Batch Test Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-batch-test-api-phrasing-overlay/)
+- [Retell AI Create Chat Agent Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-chat-agent-api-phrasing-overlay/)
+- [Retell AI Create Chat Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-chat-api-phrasing-overlay/)
+- [Retell AI Create Chat Completion Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-chat-completion-api-phrasing-overlay/)
+- [Retell AI Create Conversation Flow Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-conversation-flow-api-phrasing-overlay/)
+- [Retell AI Create Conversation Flow Component Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-conversation-flow-component-api-phrasing-overlay/)
+- [Retell AI Create Knowledge Base Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-knowledge-base-api-phrasing-overlay/)
+- [Retell AI Create Phone Call Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-phone-call-api-phrasing-overlay/)
+- [Retell AI Create Phone Number Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-phone-number-api-phrasing-overlay/)
+- [Retell AI Create Retell Llm Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-retell-llm-api-phrasing-overlay/)
+- [Retell AI Create Sms Chat Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-sms-chat-api-phrasing-overlay/)
+- [Retell AI Create Test Case Definition Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-test-case-definition-api-phrasing-overlay/)
+- [Retell AI Create Web Call Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-create-web-call-api-phrasing-overlay/)
+- [Retell AI Delete Agent Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-delete-agent-api-phrasing-overlay/)
+- [Retell AI Delete Agent Version Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-delete-agent-version-api-phrasing-overlay/)
+- [Retell AI Delete Call Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-delete-call-api-phrasing-overlay/)
+- [Retell AI Delete Chat Agent Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-delete-chat-agent-api-phrasing-overlay/)
+- [Retell AI Delete Conversation Flow Api Phrasing Overlay](https://apis.io/overlays/retell-ai/retell-ai-delete-conversation-flow-api-phrasing-overlay/)
+- …and 53 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Retell AI — asyncapi rules](https://apis.io/rules/retell-ai/retell-ai-asyncapi-spectral-rules/)
+- [Retell AI API Rules](https://apis.io/rules/retell-ai/retell-ai-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Retell Ai Authentication](https://apis.io/security/retell-ai/retell-ai-authentication/)
-- [Retell Ai Domain Security](https://apis.io/security/retell-ai/retell-ai-domain-security/)
+- [Retell AI Authentication](https://apis.io/security/retell-ai/retell-ai-authentication/)
+- [Retell AI Domain Security](https://apis.io/security/retell-ai/retell-ai-domain-security/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Retell Ai Plans Pricing](https://apis.io/plans/retell-ai/retell-ai-plans-pricing/)
-- [Retell Ai Price Estimates](https://apis.io/plans/retell-ai/retell-ai-price-estimates/)
+- [Retell AI Plans Pricing](https://apis.io/plans/retell-ai/retell-ai-plans-pricing/)
+- [Retell AI Price Estimates](https://apis.io/plans/retell-ai/retell-ai-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Retell Ai Rate Limits](https://apis.io/rate-limits/retell-ai/retell-ai-rate-limits/)
+- [Retell AI Rate Limits](https://apis.io/rate-limits/retell-ai/retell-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Retell Ai Finops](https://apis.io/finops/retell-ai/retell-ai-finops/)
+- [Retell AI Finops](https://apis.io/finops/retell-ai/retell-ai-finops/)
 
 ## Where to find this API
 
@@ -251,24 +377,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.retellai.com/)
 - [Documentation](https://docs.retellai.com/)
+- [Getting started](https://docs.retellai.com/get-started/quick-start)
 - [Pricing](https://www.retellai.com/pricing)
+- [Changelog](https://www.retellai.com/changelog)
 - [Blog](https://www.retellai.com/blog)
+- [Trust centre](https://trust.retellai.com)
+- [Terms of service](https://www.retellai.com/legal/terms-of-service)
 - [GitHub](https://github.com/RetellAI)
+- [Status](https://status.retellai.com/)
 
 ## API Evangelist rating
 
-**Kin Score 38.5** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 36.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 56.8 |
+| Contract quality | 58.7 |
 | Contract governance | 11.4 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 55.3 |
+| Access clarity | 44.7 |
 
-**Agent readiness 30.5** — agent-ready
+**Agent readiness 40.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -278,13 +409,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -293,8 +424,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — AI & Biometrics
+**Regulatory alignment 5.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/retell-ai/](https://apis.io/providers/retell-ai/).
 
